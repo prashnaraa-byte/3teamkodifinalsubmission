@@ -89,12 +89,10 @@ python3 main.py
 
 ## 5. 참고 자료 및 소스 코드
 
-* **팀 프로젝트 GitHub 저장소:** https://github.com/hwangjh0220/Autofit_teamproject
-* **개인 정리 GitHub 저장소:** https://github.com/prashnaraa-byte/3teamkodifinalsubmission
-* **메인 실행 파일 (`main.py`):** https://github.com/hwangjh0220/Autofit_teamproject/blob/main/main.py
-* **기상/대기질 수집 모듈 (`weather.py`):** https://github.com/hwangjh0220/Autofit_teamproject/blob/main/weather.py
-* **AI 코디 추천 모듈 (`recommendation.py`):** https://github.com/hwangjh0220/Autofit_teamproject/blob/main/recommendation.py
-* **텔레그램 알림 모듈 (`notifier.py`):** https://github.com/hwangjh0220/Autofit_teamproject/blob/main/notifier.py
+## 5. 참고 자료 및 소스 코드
 
-본 저장소는 창의적 공학설계(AD) 3조 팀 프로젝트에서 제가 담당한 부분을 정리한 개인 프로젝트 소개 페이지입니다.  
-전체 프로젝트 소스 코드는 위의 **팀 프로젝트 GitHub 저장소**에서 확인할 수 있습니다.
+* **팀 프로젝트 GitHub 저장소:** https://github.com/hwangjh0220/Autofit_teamproject
+* **개인 제출용 GitHub 저장소:** https://github.com/prashnaraa-byte/3teamkodifinalsubmission
+* **주요 모듈 및 실행 파일 (`main.py`, `weather.py`, `recommendation.py`, `notifier.py`):** https://github.com/hwangjh0220/Autofit_teamproject 에서 확인 가능
+
+본 저장소는 창의적 공학설계(AD) 3조 팀 프로젝트에서 제가 담당한 부분을 정리한 개인 프로젝트 소개 저장소이며, 전체 프로젝트 코드는 위 팀 프로젝트 GitHub 저장소에서 확인할 수 있습니다.
