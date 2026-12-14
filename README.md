@@ -21,6 +21,7 @@
 | 담당 역할 | 텔레그램 알림 모듈 구현 및 환경 변수 관리 |
 | 개발 언어 | Python |
 | 주요 기술 | Telegram Bot API, `python-dotenv`, 기상청·에어코리아 API, LLM API |
+| 포트폴리오 | [prashnaraa-byte.github.io](https://prashnaraa-byte.github.io/) |
 
 ## 프로젝트 배경 및 목표
 
@@ -123,5 +124,6 @@ python3 main.py
 - **팀 프로젝트 저장소:** [Autofit_teamproject](https://github.com/hwangjh0220/Autofit_teamproject)
 - **개인 제출용 저장소:** [3teamkodifinalsubmission](https://github.com/prashnaraa-byte/3teamkodifinalsubmission)
 - **담당 모듈:** 팀 프로젝트 저장소의 `notifier.py`
+- **포트폴리오 사이트:** [prashnaraa-byte.github.io](https://prashnaraa-byte.github.io/)
 
 이 문서는 창의적 공학설계(AD) 3조 팀 프로젝트 중 개인 담당 범위를 소개합니다. 전체 프로젝트 코드와 모듈 구현은 팀 프로젝트 저장소에서 확인할 수 있습니다.
